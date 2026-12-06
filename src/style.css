@@ -1,0 +1,41 @@
+:root{--paper:#fcf6e9;--ink:#241d17;--red:#9d3325;--muted:#67574d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft YaHei",sans-serif}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid #c47c43;outline-offset:5px}
+.wrap{width:min(1120px,90%);margin:auto}
+header .wrap,nav,.section-head,.dish-title{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+header{padding:20px 0}
+.brand{font-family:SimSun,serif;font-size:28px;font-weight:bold}
+.brand small{font:14px sans-serif;margin-left:10px;color:var(--muted)}
+nav a:hover{color:var(--red)}
+.hero{background:linear-gradient(90deg,#201610 0%,#201610d9 32%,#20161035 100%),url('https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1800&q=85') center 55%/cover,#201610;color:#fff7e9;padding:clamp(75px,12vw,155px) 0}
+.eyebrow{color:#e9b683;letter-spacing:.2em;font-weight:bold}
+.hero h1{font:700 clamp(49px,8vw,96px)/1.1 SimSun,serif;margin:.2em 0}
+.hero p{line-height:1.8;max-width:28em}
+.cta{display:inline-block;padding:14px 25px;background:var(--red);color:white;border-radius:4px;margin-top:12px}
+section{padding:60px 0}
+h2{font:700 clamp(32px,5vw,49px)/1.1 SimSun,serif;margin:0 0 14px}
+.section-head p,.card p,.visit p{color:var(--muted);line-height:1.7}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 24px}
+button{font:inherit;color:inherit;background:transparent;border:1px solid #c7aa96;border-radius:30px;padding:8px 15px;cursor:pointer}
+button[aria-pressed=true]{background:var(--red);color:white;border-color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fffaf1;border:1px solid #e8d8c6;border-radius:8px;overflow:hidden}
+.card img{display:block;width:100%;height:clamp(180px,21vw,230px);object-fit:cover;background:#e6c9a8}
+.card div.body{padding:18px}
+.dish-title h3,.card p{margin:0}
+.dish-title strong{color:var(--red);white-space:nowrap}
+.card p{margin-top:8px}
+.visit{background:#efdfcc}
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.visit dl{margin:0}
+.visit dt{margin-top:11px;font-weight:bold}
+.visit dd{margin:5px 0;color:var(--muted)}
+footer{background:#241d17;color:#f7e4cf;padding:22px 0}
+@media(max-width:690px){.grid,.visit .wrap{grid-template-columns:1fr}
+.section-head{display:block}
+.brand small{display:none}
+section{padding:44px 0}
+}
+
